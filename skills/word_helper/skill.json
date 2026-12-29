@@ -1,0 +1,17 @@
+{
+  "name": "word_helper",
+  "description": "Does simple text tasks like counting words.",
+  "instructions": "When the user asks how many words are in some text, use the count_words tool.",
+  "enabled": true,
+  "tools": [
+    {
+      "name": "count_words",
+      "description": "Count the number of words in some text.",
+      "input_schema": {
+        "type": "object",
+        "properties": {"text": {"type": "string"}},
+        "required": ["text"]
+      }
+    }
+  ]
+}
