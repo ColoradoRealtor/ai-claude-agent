@@ -1,0 +1,6 @@
+{
+  "model": "claude-haiku-5-5",
+  "max_tokens": 1024,
+  "max_steps": 6,
+  "log_file": "robo.log"
+}
